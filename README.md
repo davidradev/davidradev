@@ -1,7 +1,7 @@
 # Hey, I'm David 👋
  
 **ML & Data Engineer**  
-Spain · EU Work Authorization · [davidra.dev](https://davidra.dev) · [linkedin.com/in/davidradev](https://linkedin.com/in/davidradev)
+Spain · [davidra.dev](https://davidra.dev) · [linkedin.com/in/davidradev](https://linkedin.com/in/davidradev)
  
 ---
  
