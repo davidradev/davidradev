@@ -15,7 +15,7 @@ Snowflake · dbt · Python · SQL · Airflow · Azure · MLflow · TensorFlow ·
  
 ## 📜 Certs
  
-❄️ Snowpro Associate &nbsp;·&nbsp; 🟡 AWS ML Associate *(in progress)* &nbsp;·&nbsp; 📊 Power BI Data Analyst
+❄️ Snowpro Associate &nbsp;·&nbsp; 🟡 AWS ML Associate &nbsp;·&nbsp; 📊 Power BI Data Analyst
  
 ---
  
